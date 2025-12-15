@@ -1,0 +1,45 @@
+Course_Code,Course_Title,Semester,Academic_Year,Credit_Hours,Grade_Letter
+CEng2103,Engineering Mechanics I (Statics),"Year II, Semester I",2021/2022,3,C+
+Comp2003,Introduction to Computer Programming,"Year II, Semester I",2021/2022,3,A
+Econ2009,Economics,"Year II, Semester I",2021/2022,3,F
+GLTr2011,Global Trend,"Year II, Semester I",2021/2022,3,B-
+Math1014,Applied Mathematics IIB,"Year II, Semester I",2021/2022,3,B+
+MEng2101,Engineering Drawing,"Year II, Semester I",2021/2022,3,A-
+ECEg2102,Fundamentals of Electrical Engineering,"Year II, Semester II",2021/2022,4,A
+ECEg2110,Probability and Random Processes,"Year II, Semester II",2021/2022,3,C
+Hist2002,History of Ethiopia and the Horn,"Year II, Semester II",2021/2022,3,A
+Math2042,Applied Mathematics IIIB,"Year II, Semester II",2021/2022,4,C-
+MEng2102,Engineering Mechanics II (Dynamics),"Year II, Semester II",2021/2022,3,B
+MEng2114,Engineering Thermodynamics,"Year II, Semester II",2021/2022,3,B
+ECEg3101,Computational Methods,"Year III, Semester I",2022/2023,3,B-
+ECEg3103,Applied Electronics I,"Year III, Semester I",2022/2023,4,B
+ECEg3105,Signals and System Analysis,"Year III, Semester I",2022/2023,3,A-
+ECEg3107,Electromagnetic Fields,"Year III, Semester I",2022/2023,3,A
+ECEg3109,Object Oriented Programming,"Year III, Semester I",2022/2023,3,B
+ECEg3111,Research Methods and Presentation,"Year III, Semester I",2022/2023,3,C-
+ECEg3113,Electrical Workshop Practices I,"Year III, Semester I",2022/2023,1,B-
+ECEg3102,Applied Electronics II,"Year III, Semester II",2022/2023,3,A
+ECEg3104,Digital Logic Design,"Year III, Semester II",2022/2023,4,D
+ECEg3106,Network Analysis and Synthesis,"Year III, Semester II",2022/2023,3,A-
+ECEg3108,Digital Signal Processing,"Year III, Semester II",2022/2023,3,C-
+ECEg3110,Electrical Machines I,"Year III, Semester II",2022/2023,4,C+
+ECEg3112,Electrical Workshop Practices II,"Year III, Semester II",2022/2023,2,A
+ECEg4101,Introduction to Communication Systems,"Year IV, Semester I",2023/2024,3,A
+ECEg4103,Computer Architecture and Organization,"Year IV, Semester I",2023/2024,4,D
+ECEg4105,Introduction to Control Systems,"Year IV, Semester I",2023/2024,3,A
+ECEg4107,Electrical Measurements and Instrumentation,"Year IV, Semester I",2023/2024,3,A
+ECEg4109,Power Systems I,"Year IV, Semester I",2023/2024,3,D
+IETP4115,Integrated Engineering team project,"Year IV, Semester I",2023/2024,3,A+
+ECEg4100,Industry Internship,"Year IV, Semester II",2023/2024,6,P
+ECEg4102,Microprocessors and Interfacing,"Year IV, Semester II",2023/2024,4,C+
+ECEg4112,Integrated Design Project,"Year IV, Semester II",2023/2024,3,B+
+ECEg4404,Data Structures and Algorithm,"Year IV, Semester II",2023/2024,4,A
+ECEg4406,Data Communications and Computer Networks,"Year IV, Semester II",2023/2024,4,A
+ECEg4410,Database Systems,"Year IV, Semester II",2023/2024,3,D
+ECEg5107,Final year project I,"Year V, Semester I",2024/2025,6,P
+ECEg5401,Operating Systems,"Year V, Semester I",2024/2025,3,C+
+ECEg5403,Embedded Systems,"Year V, Semester I",2024/2025,4,A-
+ECEg5405,VLSI Design,"Year V, Semester I",2024/2025,3,B+
+ECEg5407,Introduction to Machine Learning,"Year V, Semester I",2024/2025,3,C+
+ECEg5409,Software Engineering,"Year V, Semester I",2024/2025,3,A
+ECEg5511,Robotics and Computer Vision,"Year V, Semester I",2024/2025,3,B+
