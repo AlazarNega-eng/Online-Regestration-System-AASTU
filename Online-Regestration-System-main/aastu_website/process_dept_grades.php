@@ -1,6 +1,7 @@
 <?php
 session_start();
 require_once 'db_connect.php'; // Establishes $conn
+require_once 'helpers.php'; // Provides logAction and utility functions
 
 // --- Authentication & Role Check ---
 if (!isset($_SESSION['user_id']) || !isset($_SESSION['role']) || $_SESSION['role'] !== 'dept_head') {

@@ -128,6 +128,16 @@ $current_page = basename($_SERVER['PHP_SELF']); // Get current page name for act
         const links = document.querySelectorAll('a:not([target="_blank"]):not(.no-loading)');
         links.forEach(link => {
           link.addEventListener('click', function(e) {
+            const href = this.getAttribute('href') || '';
+
+            // Do NOT show loading for in-page anchors or JS pseudo-links
+            if (
+              href.startsWith('#') ||                    // same-page section links
+              href.toLowerCase().startsWith('javascript:') // javascript:void(0) etc.
+            ) {
+              return;
+            }
+
             showLoading('Loading page...');
           });
         });

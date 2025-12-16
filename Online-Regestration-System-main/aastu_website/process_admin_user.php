@@ -1,7 +1,7 @@
 <?php
 session_start();
 require_once 'db_connect.php';
-// require_once 'helpers.php'; // Not strictly needed here
+require_once 'helpers.php'; // Needed for logAction and helpers
 
 // --- Auth & Role Check & Connection ---
 if (!isset($_SESSION['user_id']) || !isset($_SESSION['role']) || $_SESSION['role'] !== 'registrar') { /* ... */ exit; }
